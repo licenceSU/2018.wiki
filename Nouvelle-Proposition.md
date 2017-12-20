@@ -10,9 +10,9 @@ Un exemple frappant c'est le S3 de Physique et Mécanique où Math, Thermo et Pr
 
 UE Commune     |     Mécanique    |   Physique 
 --- | --- | --- 
-Math 1 (6 ECTS)     |        1        |      value 
-Thermo I (6ECTS)        |        2        |      value 
-Programmation I (6 ECTS)      |        3        |      value 
+Math 1 (6 ECTS)     |        UE  (6 ECTS)       |     UE  (6 ECTS)
+Thermo 1 (6ECTS)        |       UE  (6 ECTS)        |      UE  (6 ECTS) 
+Programmation 1 (6 ECTS)      |               |      
 
 Markdown | Less | Pretty
 --- | --- | ---
