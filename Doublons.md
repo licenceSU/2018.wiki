@@ -43,3 +43,15 @@
 - Machines thermiques, moteur et réfrigérateur, cycle de Carnot
 - Transitions de phase des corps purs : phénoménologie, chaleur latente, introduction aux lois d’évolution
 des systèmes : potentiels thermodynamiques G et F, relation de Clapeyron - étude de l’équilibre liquide/vapeur
+
+## Mécanique (2A102 Transferts thermiques)
+
+- Notions générales sur les différents types de transfert de chaleur. Conduction, convection, rayonnement.
+- Notion de température et de flux de chaleur.
+- Bilan d’énergie. Etablissement de l’équation de la chaleur. Conditions aux limites et conditions initiales.
+- Conduction thermique : généralités. Loi de Fourier.
+- Convection thermique : généralités. Coefficient d’échange, Loi de Newton.
+- Conduction stationnaire 1D : Milieux plans, cylindriques et sphériques, résistances thermiques, résistances de contact.
+- Introduction à la conduction instationnaire : bloc isotherme.
+- Modélisation d’ailettes de refroidissement.
+- Introduction aux échanges de chaleur par rayonnement.
