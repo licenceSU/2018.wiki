@@ -10,4 +10,4 @@ Ici l'existant dans les Licences de l'UPMC
 
 ![Mono](http://www.licence.physique.upmc.fr/_resources-images/2-cursus-L2/PMD/PMD-Mono-Standard_174x673.jpg)
 
-![Exigeant] (http://www.licence.physique.upmc.fr/_resources-images/2-cursus-L2/PMD/PMD-Mono-Exigeant_185x673.jpg)
+![Exigeant](http://www.licence.physique.upmc.fr/_resources-images/2-cursus-L2/PMD/PMD-Mono-Exigeant_185x673.jpg)
