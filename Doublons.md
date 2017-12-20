@@ -16,4 +16,10 @@
 - Quelques exemples d'applications physiques.
 - Équations différentielles d'ordre 1 et d'ordre 2, certains types. Leur analyse et leur résolutions.
 
-## Meca (2M256 
+## Meca (2M256 Analyse vectorielle et intégrales multiples)
+- Fonctions de plusieurs variables, différentielles.
+- Formalisme des formes différentielles, champs de vecteurs, gradient, rotationnel et divergence.
+- Diverses manières de définir une courbe ou une surface, courbes et surfaces paramétrées, plan tangent, vecteur normal.
+- Intégrales multiples, théorème de Fubini et changement de variables.
+- Circulation d'un vecteur et théorèmes de Green-Riemann et de Stokes.
+- Notion de flux et théorème de la divergence.
