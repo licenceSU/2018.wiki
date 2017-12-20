@@ -3,7 +3,8 @@
 
 ## Avant propos 
 Les fichiers sont dans le répertoire 'code' (en haut à gauche)
-Une [aide](https://github.com/adam-p/markdown-here/wiki/Markdown-Here-Cheatsheet) pour écrire dans le wiki 
+
+Aussi une [aide](https://github.com/adam-p/markdown-here/wiki/Markdown-Here-Cheatsheet) pour écrire dans le wiki. 
 
 
 ## Quelques pages pour y travailler 
