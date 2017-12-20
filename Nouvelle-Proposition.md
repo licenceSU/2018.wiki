@@ -13,3 +13,8 @@ Un exemple frappant c'est le S3 de Physique et Mécanique où Math, Thermo et Pr
 | Math 1 (6 ECTS)     |        1        |      value |
 | Thermo I (6ECTS)        |        2        |      value |
 | Programmation I (6 ECTS)      |        3        |      value |
+
+Markdown | Less | Pretty
+--- | --- | ---
+*Still* | `renders` | **nicely**
+1 | 2 | 3
