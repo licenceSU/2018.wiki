@@ -14,7 +14,8 @@ Math 1 (6 ECTS)     |        UE  (6 ECTS)       |     UE  (6 ECTS)
 Thermo 1 (6ECTS)        |       UE  (6 ECTS)        |      UE  (6 ECTS) 
 Programmation 1 (6 ECTS)      |               |      
 
-Markdown | Less | Pretty
---- | --- | ---
-*Still* | `renders` | **nicely**
-1 | 2 | 3
+
+Guidelines
+
+* UE communes
+* UE TP (que des TP) propres et partagées (example TP Fluides-Thermo pour Mécanique/Physique/Chimie)
