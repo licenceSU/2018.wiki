@@ -1,12 +1,12 @@
 
-Projet Licence Zone 52
+# Projet Licence Zone 52
 
-jmf (dans code les fichiers, je mettrai une aide car c'est compliqué)
+## Avant propos 
+Les fichiers sont dans le répertoire 'code' (en haut à gauche)
+Une [aide](https://github.com/adam-p/markdown-here/wiki/Markdown-Here-Cheatsheet) pour écrire dans le wiki 
 
-Une aide pour écrire dans le wiki 
-[[https://github.com/adam-p/markdown-here/wiki/Markdown-Here-Cheatsheet]]
 
-Quelques pages pour y travailler 
+## Quelques pages pour y travailler 
 
 * [[Existant UPMC]] Ce qui existe aujourd'hui 
 * [[Doublons]] Ce que l'on peut trouver en commun
