@@ -23,3 +23,23 @@
 - Intégrales multiples, théorème de Fubini et changement de variables.
 - Circulation d'un vecteur et théorèmes de Green-Riemann et de Stokes.
 - Notion de flux et théorème de la divergence.
+
+# Thermo
+
+## Physique (2P003 : Energie et entropie)
+-- Cours 1 à 3 – Mécanique des fluides
+- Hydrostatique macroscopique, poussée d’Archimède
+- Hydrodynamique : bilans macroscopiques de matière, d’énergie – théorème de Bernoulli
+- Introduction aux fluides visqueux, écoulements complexes, nombre de Reynolds
+-- Cours 4 à 6 – Théorie cinétique et phénomènes de transport
+- Modèle microscopique du gaz parfait – distribution des vitesses – température cinétique et équation d’état - ouverture sur les gaz réels
+- Diffusion moléculaire, description macroscopique, bilan de matière
+- Température, chaleur, diffusion thermique – notion sur la convection et le rayonnement 
+-- Cours 7 à 13 
+– Thermodynamique
+- Travail, chaleur, énergie interne et énoncé du 1er principe de la thermodynamique ; mise en œuvre du premier principe : loi de Laplace, cycle thermodynamique
+- Introduction à l’entropie statistique sans facteur de Boltzmann – la détente de Joule, loi Gaussienne, l’information et l’entropie, macro-état/micro-état
+- Second principe de la thermodynamique, réversibilité/irréversibilité, identité fondamentale, bilans entropiques
+- Machines thermiques, moteur et réfrigérateur, cycle de Carnot
+- Transitions de phase des corps purs : phénoménologie, chaleur latente, introduction aux lois d’évolution
+des systèmes : potentiels thermodynamiques G et F, relation de Clapeyron - étude de l’équilibre liquide/vapeur
