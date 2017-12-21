@@ -14,7 +14,8 @@ Math 1 (6 ECTS)     |        UE  (6 ECTS)       |     UE  (6 ECTS)
 Thermo 1 (6ECTS)        |       UE  (6 ECTS)        |      UE  (6 ECTS) 
 Meca 1 (6 ECTS)      |               |      
 
-Meca 1 : Solldes Rigides, Approche de Lagrange
+Meca 1 : Solides Rigides, Approche de Lagrange
+
 Guidelines
 
 * UE communes
