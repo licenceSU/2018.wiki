@@ -4,7 +4,7 @@
 ## Avant propos 
 Les fichiers sont dans le répertoire ''<>Code puis FILES'' (en haut à gauche)
 
-Aussi une [aide](https://github.com/adam-p/markdown-here/wiki/Markdown-Here-Cheatsheet) pour écrire dans le wiki. 
+Aussi une [aide](https://github.com/adam-p/markdown-here/wiki/Markdown-Here-Cheatsheet) sur le language Markdown pour écrire dans le wiki. 
 
 
 ## Quelques pages pour y travailler 
