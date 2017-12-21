@@ -2,7 +2,7 @@
 # Projet Licence Zone 52
 
 ## Avant propos 
-Les fichiers sont dans le répertoire '<>Code puis FILES' (en haut à gauche)
+Les fichiers sont dans le répertoire ''<>Code puis FILES'' (en haut à gauche)
 
 Aussi une [aide](https://github.com/adam-p/markdown-here/wiki/Markdown-Here-Cheatsheet) pour écrire dans le wiki. 
 
