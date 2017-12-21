@@ -12,9 +12,9 @@ UE Commune     |     Mécanique    |   Physique
 --- | --- | --- 
 Math 1 (6 ECTS)     |        UE  (6 ECTS)       |     UE  (6 ECTS)
 Thermo 1 (6ECTS)        |       UE  (6 ECTS)        |      UE  (6 ECTS) 
-Programmation 1 (6 ECTS)      |               |      
+Meca 1 (6 ECTS)      |               |      
 
-
+Meca 1 : Solldes Rigides, Approche de Lagrange
 Guidelines
 
 * UE communes
