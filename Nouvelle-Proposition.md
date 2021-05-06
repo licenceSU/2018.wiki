@@ -12,11 +12,29 @@ UE Commune     |     Mécanique    |   Physique
 --- | --- | --- 
 Math 1 (6 ECTS)     |        UE  (6 ECTS)       |     UE  (6 ECTS)
 Thermo 1 (6ECTS)        |       UE  (6 ECTS)        |      UE  (6 ECTS) 
-Meca 1 (6 ECTS)      |               |      
+Programmation 1 (6 ECTS)      |               |      
 
-Meca 1 : Solides Rigides, Approche de Lagrange
 
 Guidelines
 
 * UE communes
 * UE TP (que des TP) propres et partagées (example TP Fluides-Thermo pour Mécanique/Physique/Chimie)
+
+
+* Idée
+
+S5
+
+ - Mathématiques II (analyse fonctionnelle) 
+ - Physique II (structure de la Matière  (micro, thermo) )
+ - Méthodes Numériques II (langages de programmation et algorithmes)
+ - Mécanique II (mécanique analytique, équations de Lagrange)
+ - Systèmes expérimentaux II 
+
+S4
+
+ - Mathématiques III (équations différentielles ordinaires et partielles) 
+ - Physique III (continuum, physique et mécanique de fluides ) 
+ - Méthodes Numériques III (algorithmes pour la physique et la mécanique)
+ - Mécanique III (mécanique du solide rigide)
+ - Systèmes expérimentaux III 
